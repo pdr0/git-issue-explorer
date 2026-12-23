@@ -1,4 +1,4 @@
-import { MemoryRouter as Router, Routes, Route } from 'react-router-dom';
+import { MemoryRouter as Router, Routes, Route } from 'react-router';
 import RepoInput from './components/RepoInput/RepoInput';
 import GitHubIssues from './components/GitHubIssues/GitHubIssues';
 import { MainProvider } from './providers/MainProvider';

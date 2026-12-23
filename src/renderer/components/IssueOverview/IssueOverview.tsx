@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import { useGitHubStateContext } from '../../contexts/MainContext';
 import { GitHubState } from '../../../definitions';
 import { fetchIssue } from '../../data-provider';
